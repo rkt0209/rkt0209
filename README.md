@@ -1,18 +1,7 @@
 <h2 align="center">Hi 👋! I'm Rohit Kumar<br>An Eager Android & Backend Developer from India 🇮🇳</h2>
 
 ---
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=rkt0209&show_icons=true&include_all_commits=true&count_private=true&theme=dracula" height="150"/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rkt0209&layout=compact&langs_count=6&theme=dracula" height="150"/>
-</div>
 
----
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=rkt0209.rkt0209&left_color=midnightblue&left_text=Profile%20Views"/>
-</div>
-
----
 
 ## 🔥 GitHub Streak
 <div align="center">
