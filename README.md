@@ -53,8 +53,7 @@
 ## 🚀 About Me
 - 🌱 Currently learning **DSA, Flutter, Firebase & Backend Systems**
 - 💬 Ask me about **Cross-platform development, APIs & Firebase**
-- 📫 Reach me at **rohitdhankhar7347@gmail.com**
-- 🎯 Aspiring **Open Source Contributor (GSOC 2026)**
+- 📫 Reach me at **rohitdhankhar7347@gmail.com*
 
 ---
 
