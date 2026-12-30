@@ -11,13 +11,6 @@
 
 ---
 
-## 📈 Open Source Activity Graph (PRs & Commits)
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rkt0209&theme=dracula"/>
-</div>
-
----
-
 ## 🧠 Contribution Summary (PRs, Reviews, Commits)
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rkt0209&theme=dracula"/>
