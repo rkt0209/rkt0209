@@ -48,25 +48,5 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30"/>
 </div>
 
----
 
-## 🚀 About Me
-- 🌱 Currently learning **DSA, Flutter, Firebase & Backend Systems**
-- 💬 Ask me about **Cross-platform development, APIs & Firebase**
-- 📫 Reach me at **rohitdhankhar7347@gmail.com*
 
----
-
-<img align="right" height="300" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Designer.gif"/>
-
----
-
-## 🤝 Connect With Me
-<div align="left">
-  <a href="https://www.linkedin.com/in/rohit-kumar-ba9543282" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40"/>
-  </a>
-  <a href="https://www.instagram.com/_ro_hitchoudhary" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40"/>
-  </a>
-</div>
